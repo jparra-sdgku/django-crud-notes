@@ -1,0 +1,117 @@
+.notes {
+    padding: 1rem;
+    background-color: #f4f4f4;
+}
+
+.notes h1 {
+    text-align: center;
+    color: darkcyan;
+}
+
+.notes .note-item {
+    border-color: white;
+    border-radius: 4px;
+    border: 2px solid #97afb9;
+    padding: 5px;
+    width: 400px;
+    height: 400px;
+    overflow: hidden;
+    display: inline-block;
+    vertical-align: top;
+    text-align: center;
+}
+
+.notes .note-item img {
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+.image-container {
+    width: 100%;
+    height: 200px; 
+    overflow: hidden;
+}
+
+.notes .note-item h4 {
+    font-weight: 400;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.notes .note-item label {
+    color: #b0b0b0;
+}
+
+
+.create-note {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    max-width: 400px;
+    margin: 2rem auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.create-note h1 {
+    color: #0f70ac;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.create-note form p {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.create-note label {
+    color: #666;
+    margin-bottom: 0.5rem;
+}
+
+.create-note input, .create-note textarea {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 0.5rem;
+}
+
+.create-note textarea {
+    min-height: 100px;
+}
+
+.create-note .btn {
+    background: #0f70ac;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 0.75rem;
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.create-note .btn:hover {
+    background: #0d5a8a;
+}
+
+
+.edit-btn {
+    background: #0f70ac;
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    text-align: center;
+    margin-top: auto;
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+    transition: background 0.3s ease;
+}
+
+.edit-btn:hover {
+    background: #0d5a8a;
+    color: white;
+    text-decoration: none;
+}

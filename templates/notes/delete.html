@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block title %} Create Notes {% endblock %}
+
+{% load static %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/notes.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="create-note">
+    <h1>¿Estás seguro que deseas eliminar esta nota?</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+    
+           <h4><strong>Título:</strong> {{ note.title }}</h4>
+            <p><strong>Contenido:</strong> {{ note.content }}</p>
+            <p><strong>Creado el:</strong> {{ note.created_on }}</p>
+
+        <button class="btn btn-dark"> Delete Note </button>
+    </form>
+</div>
+{% endblock %}

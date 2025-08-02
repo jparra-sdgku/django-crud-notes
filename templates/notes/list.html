@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title%} Notes {% endblock title %}
+
+{% load static %}
+
+{% block css %} 
+ <link rel="stylesheet" href="{% static 'css/notes.css' %}">
+{% endblock css %}
+
+{% block content %}
+
+<div class="notes">
+    <h1> These are all your Notes</h1>
+
+    {% for note in note_list %} 
+    <div class="note-item">        
+            {% if note.image %}
+            <div class="image-container">
+            <img src="{{note.image.url}}" alt="" >
+            </div>
+            {% endif %}
+
+            <h4>{{ note.title }}</h4>
+            <label>{{ note.created_on }} </label>
+            <p>{{ note.content|truncatewords:15 }}</p>
+        <a href="{% url 'note_update' note.pk %}" class="edit-btn">Edit</a>
+        <a href="{% url 'note_delete' note.pk %}" class="edit-btn">Delete</a>
+
+
+    </div>
+     
+
+    {% endfor %}
+
+</div>
+
+{% endblock content %}
+ 
